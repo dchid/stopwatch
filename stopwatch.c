@@ -1,5 +1,7 @@
-// stopwatch.c
-// Compile: gcc -O2 -std=c11 -Wall -Wextra -o stopwatch stopwatch.c
+/*
+* Stopwatch
+* © David Chidester 2025
+*/
 
 #include <stdio.h>
 #include <stdlib.h>
